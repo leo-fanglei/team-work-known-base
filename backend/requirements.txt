@@ -1,0 +1,31 @@
+# 核心框架
+fastapi>=0.100.0
+uvicorn[standard]>=0.20.0
+
+# 数据库
+sqlalchemy>=2.0.0
+alembic
+
+# 认证和安全
+python-jose[cryptography]
+passlib[bcrypt]
+python-multipart
+
+# 文件处理
+PyPDF2
+python-docx
+openpyxl
+Pillow
+
+# 工具库
+pydantic>=2.0.0
+python-dotenv
+email-validator
+
+# HTTP和网络
+httpx
+aiofiles
+
+# 测试
+pytest
+pytest-asyncio
